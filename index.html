@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIでクスッと笑えるミニゲームを作って遊ぶ会</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #fff; }
+  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+<!-- Apps Script のサイトをこの枠の中に表示すると、上に「Google Apps Script のユーザーが作成したアプリ」の帯が出ない -->
+<iframe id="app" title="AIでクスッと笑えるミニゲームを作って遊ぶ会" allow="clipboard-read; clipboard-write; fullscreen; autoplay"></iframe>
+<script>
+  // ?p=G1 や ?p=w3-… などの続きは、そのまま Apps Script に渡す
+  var APP = 'https://script.google.com/macros/s/AKfycbzsTdG8qUjfwYncneFP1HCcpeczfPjWsMVzpCWRaedpy6F3BvOKRMNz6ZVwv8CBIB3AFg/exec';
+  var app = document.getElementById('app');
+  app.onload = function () { app.focus(); };
+  app.src = APP + location.search;
+</script>
+</body>
+</html>
